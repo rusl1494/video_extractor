@@ -1,0 +1,9 @@
+{
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+  "timeout_seconds": 25,
+  "delay_seconds": 0.8,
+
+  "media_types": ["movies", "video"],
+  "search_rows": 25,
+  "search_sort": "downloads desc"
+}
